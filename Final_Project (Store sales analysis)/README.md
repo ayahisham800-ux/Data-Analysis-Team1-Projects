@@ -143,11 +143,11 @@ Behind the pages: an animated cover page with a single **EXPLORE DASHBOARD** but
 
 | Member | Role | Part of the project |
 | --- | --- | --- |
-| **Aya Hisham** | Team Leader | Project planning, requirements and analysis, database and UI/UX design with Ahmed, dashboard build, testing and results, conclusion, presentation |
-| **Ahmed Maher** | Dashboard & Design | UI/UX design, dashboard build, the added DAX measures with Aya , demo video With Aya |
+| **Aya Hisham** | Team Leader | Project planning, requirements and analysis, database and UI/UX design with Ahmed, dashboard build, testing and results, conclusion, presentation and infographic |
+| **Ahmed Maher** | Dashboard & Design | UI/UX design, dashboard build, the added DAX measures with Aya Hisham , demo video With Aya Hisham |
 | **Rayan Mohamed** | Data Preparation | Python cleaning and EDA |
 | **Shorouk Soliman** | Data Engineering | SQL Server model, the Snowflake schema and its diagram |
-| **Aya Anwar** | Analytics | The 14 base DAX measures |
+| **Aya Anwar** | Analytics | The 14 base DAX measures, the Python visual and the forecast |
 
 ## 📚 References
 
